@@ -1,0 +1,6 @@
+numpy
+trimesh
+matplotlib
+scikit-learn
+# Optional (Spyder ships this):
+# qtpy
