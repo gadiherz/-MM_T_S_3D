@@ -1,0 +1,28 @@
+# Project-specific
+*.ply
+play.py
+prinDir.m
+list.txt
+dev_ws.code-workspace
+inputs/
+outputs/
+.Rhistory
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# Editors / IDEs
+.spyproject/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
